@@ -99,6 +99,3 @@ python test_portfolio.py
 
 MIT License — free for personal or commercial use.
 
----
-
-> Crafted with ❤️ by Sachin Singh | Feel free to fork, star, or contribute!
